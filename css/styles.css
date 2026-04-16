@@ -1,0 +1,113 @@
+
+/* 1. Root Setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Anton', sans-serif;
+}
+
+/* 2. Body fix to keep footer at the bottom */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 3. Background Image */
+.full-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* 4. Header - Vertical Centering Fix */
+header {
+    background-color: #079738;
+    color: #f1f1cc;
+    height: 100px;
+    padding: 0 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* This centers the logo and nav perfectly */
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.sitename {
+    font-size: 3.5rem;
+    color: #f1f1cc;
+    line-height: 1; /* Keeps the text height tight */
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navlink {
+    color: #f1f1cc;
+    text-decoration: none;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+}
+
+.navlink.active {
+    color: #a8dadc;
+    border-bottom: 2px solid #a8dadc;
+}
+
+/* 5. Main Content - The "Scroller" */
+main, .contact-form {
+    flex: 1; /* This pushes the footer down */
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Matches the transparent style in your photo */
+h1 {
+    font-size: 5rem;
+    color: black;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.3rem;
+    color: black;
+    background: rgba(255, 255, 255, 0.1); 
+    padding: 15px;
+    border-radius: 5px;
+}
+
+/* About Page Image Fix */
+.aboutcontent img {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    border: 5px solid #079738;
+    margin: 0 auto 20px;
+    display: block;
+}
+
+/* 6. Footer - Glued to bottom */
+footer {
+    background-color: #079738;
+    color: #f1f1cc;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    margin-top: auto; /* Final insurance for bottom placement */
+}
